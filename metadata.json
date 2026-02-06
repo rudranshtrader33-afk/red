@@ -1,0 +1,9 @@
+
+{
+  "name": "Rudra Extreme Trade Journal",
+  "description": "A high-performance, dark-themed trading journal for discipline tracking, strategy testing, and AI-powered performance analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

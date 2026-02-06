@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rudra Extreme Trade Journal</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ea580c' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 22V10M12 10L16 14M12 10L8 14'/%3E%3Cpath d='M4 4C4 4 4 10 12 10C20 10 20 4 20 4'/%3E%3Cpath d='M2 2L4 4'/%3E%3Cpath d='M22 2L20 4'/%3E%3Cpath d='M12 2V6'/%3E%3C/svg%3E" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --theme-primary: #ea580c;
+        --theme-primary-glow: rgba(234, 88, 12, 0.4);
+      }
+      
+      .theme-nuclear-orange { --theme-primary: #ea580c; --theme-primary-glow: rgba(234, 88, 12, 0.4); }
+      .theme-cyber-blue { --theme-primary: #0ea5e9; --theme-primary-glow: rgba(14, 165, 233, 0.4); }
+      .theme-emerald-green { --theme-primary: #10b981; --theme-primary-glow: rgba(16, 185, 129, 0.4); }
+      .theme-monochrome { --theme-primary: #fafafa; --theme-primary-glow: rgba(250, 250, 250, 0.2); }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #09090b;
+        color: #fafafa;
+        transition: background-color 0.5s ease, color 0.5s ease;
+      }
+
+      /* Dynamic Theme Overrides for Tailwind classes */
+      .text-orange-500, .text-orange-600 { color: var(--theme-primary) !important; }
+      .bg-orange-600 { background-color: var(--theme-primary) !important; }
+      .border-orange-600, .border-orange-500 { border-color: var(--theme-primary) !important; }
+      .shadow-orange-900\/20 { shadow: 0 10px 15px -3px var(--theme-primary-glow) !important; }
+      
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #18181b;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #3f3f46;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #52525b;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "recharts": "https://esm.sh/recharts@^3.7.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
